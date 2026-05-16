@@ -1,0 +1,250 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+            font-family: Arial, sans-serif;
+            background-color: #0d1117;
+            color: #e6edf3;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(-45deg, #0d1117, #161b22, #0a192f, #020617);
+            background-size: 400% 400%;
+            animation: gradientMove 10s ease infinite;
+
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.navbar {
+    background-color: #161b22;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #58a6ff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-family: Arial, sans-serif;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: #79c0ff
+}
+
+header{
+    background-color: #161b22;
+    color: #58a6ff;
+    text-align: center;
+    padding: 40px 20px;         
+    }
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+}
+ 
+header p {
+    margin-top: 8px;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+ 
+main {
+    margin: 30px auto;
+    width: 85%;
+    max-width: 960px;
+}
+ 
+
+.card {
+    background-color: #161b22;
+    border-left: 5px solid #58a6ff;
+    border-radius: 8px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    box-shadow: 3px 3px 10px rgba(88, 166, 255, 0.2);
+}
+ 
+.card h2 {
+    color: #58a6ff;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+ 
+.card p {
+    color: #c9d1d9;
+    line-height: 1.7;
+}
+ 
+
+.intro-flex {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+ 
+.intro-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #58a6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-size: 2.2rem;
+    flex-shrink: 0;
+}
+ 
+.intro-text p {
+    color: #c9d1d9;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+ 
+.intro-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+}
+ 
+.intro-links a, .project-box a {
+    display: inline-block;
+    background-color: #238636;
+    color: white;
+    font-family: Lucida Sans, sans-serif;
+    font-size: 13px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+  
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 4px;
+}
+ 
+.skill-item {
+    background-color: #0d1117;
+    border: 2px solid #58a6ff;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #58a6ff;
+    font-size: 0.95rem;
+}
+  
+.project-box {
+    background-color: #0d1117;
+    border-radius: 8px;
+    padding: 16px;
+    border: 1px solid #30363d;
+}
+ 
+.project-box h3 {
+    color: #58a6ff;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+ 
+.project-box p {
+    color:  #c9d1d9;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    margin-bottom: 14px;
+}
+
+.contact-flex {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+ 
+.contact-icon {
+    font-size: 1.4rem;
+}
+ 
+.contact-flex p {
+    margin: 0;
+}
+ 
+.contact-flex a {
+    color: #58a6ff;
+    font-family: Lucida Sans, sans-serif;
+    font-size: 13px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #c9d1d9;
+    font-size: 0.95rem;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 10px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: Arial, sans-serif;
+    outline: none
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    border-color: #58a6ff;
+}
+
+.contact-form button {
+    background-color: #238636;
+    color: white;
+    font-family: Lucida Sans, sans-serif;
+    font-size: 0.95rem;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+}
+ 
+/* ── FOOTER ── */
+footer {
+    background-color: #238636;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
